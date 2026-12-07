@@ -1,0 +1,3055 @@
+fileFormatVersion: 2
+guid: 8525bca8f9bd60a42b98cff455e2df70
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3570981143857839121
+    second: botoncito_0
+  - first:
+      213: -2363904550783562951
+    second: botoncito_1
+  - first:
+      213: 3783190240336734139
+    second: botoncito_2
+  - first:
+      213: 3380360718807928866
+    second: botoncito_3
+  - first:
+      213: -3046086800397950267
+    second: botoncito_4
+  - first:
+      213: 8720325535906106712
+    second: botoncito_5
+  - first:
+      213: 1875709745215764791
+    second: botoncito_6
+  - first:
+      213: -2814013174765564083
+    second: botoncito_7
+  - first:
+      213: -4057916247929783428
+    second: botoncito_8
+  - first:
+      213: 4755082901045646138
+    second: botoncito_9
+  - first:
+      213: -4225276262492502802
+    second: botoncito_10
+  - first:
+      213: 6081240824644473148
+    second: botoncito_11
+  - first:
+      213: -7227321342915569827
+    second: botoncito_12
+  - first:
+      213: 7848533552765174546
+    second: botoncito_13
+  - first:
+      213: -690146188056963266
+    second: botoncito_14
+  - first:
+      213: 1016453349057689835
+    second: botoncito_15
+  - first:
+      213: -555663966879178984
+    second: botoncito_16
+  - first:
+      213: 8441382327297919646
+    second: botoncito_17
+  - first:
+      213: -3326481902503094247
+    second: botoncito_18
+  - first:
+      213: 6890940368054014454
+    second: botoncito_19
+  - first:
+      213: -9111814246090412553
+    second: botoncito_20
+  - first:
+      213: -99888124923636219
+    second: botoncito_21
+  - first:
+      213: 5598281778462939742
+    second: botoncito_22
+  - first:
+      213: -8556382449965921228
+    second: botoncito_23
+  - first:
+      213: 680433740258239326
+    second: botoncito_24
+  - first:
+      213: 161567250251357993
+    second: botoncito_25
+  - first:
+      213: 4947436945528972153
+    second: botoncito_26
+  - first:
+      213: -3588791315146434996
+    second: botoncito_27
+  - first:
+      213: -237721220186011510
+    second: botoncito_28
+  - first:
+      213: -3778950756768865564
+    second: botoncito_29
+  - first:
+      213: 2108281136903416230
+    second: botoncito_30
+  - first:
+      213: 1602894842923231859
+    second: botoncito_31
+  - first:
+      213: 3614875223432581473
+    second: botoncito_32
+  - first:
+      213: -2744264793385096360
+    second: botoncito_33
+  - first:
+      213: 995242141243259777
+    second: botoncito_34
+  - first:
+      213: -3951739956998826511
+    second: botoncito_35
+  - first:
+      213: -6739109399667035481
+    second: botoncito_36
+  - first:
+      213: 1642507803511261379
+    second: botoncito_37
+  - first:
+      213: 260822736636645110
+    second: botoncito_38
+  - first:
+      213: 8392239895359547675
+    second: botoncito_39
+  - first:
+      213: 2438663520935614431
+    second: botoncito_40
+  - first:
+      213: -1259397206272769998
+    second: botoncito_41
+  - first:
+      213: 5142424460689814502
+    second: botoncito_42
+  - first:
+      213: 956283215690030924
+    second: botoncito_43
+  - first:
+      213: 7946936662168194782
+    second: botoncito_44
+  - first:
+      213: -7964980894635809132
+    second: botoncito_45
+  - first:
+      213: -6470589384932203244
+    second: botoncito_46
+  - first:
+      213: -1512296885785402785
+    second: botoncito_47
+  - first:
+      213: 5255058532857002383
+    second: botoncito_48
+  - first:
+      213: 7299826416353228616
+    second: botoncito_49
+  - first:
+      213: 5761482652936563664
+    second: botoncito_50
+  - first:
+      213: 3129671699125136278
+    second: botoncito_51
+  - first:
+      213: -8789780832680706460
+    second: botoncito_52
+  - first:
+      213: 5112143813366815268
+    second: botoncito_53
+  - first:
+      213: -3739387202370666261
+    second: botoncito_54
+  - first:
+      213: -7569974552830122264
+    second: botoncito_55
+  - first:
+      213: 1006731421313585773
+    second: botoncito_56
+  - first:
+      213: 6666807944207597880
+    second: botoncito_57
+  - first:
+      213: -3516446160059757235
+    second: botoncito_58
+  - first:
+      213: -7059776698930049563
+    second: botoncito_59
+  - first:
+      213: -1729695163994919992
+    second: botoncito_60
+  - first:
+      213: 5925630409850474004
+    second: botoncito_61
+  - first:
+      213: 4872926613759448557
+    second: botoncito_62
+  - first:
+      213: 5157443958778989141
+    second: botoncito_63
+  - first:
+      213: 7663340336560453978
+    second: botoncito_64
+  - first:
+      213: 2721277908404331253
+    second: botoncito_65
+  - first:
+      213: -975241505319632104
+    second: botoncito_66
+  - first:
+      213: 6450488379878292724
+    second: botoncito_67
+  - first:
+      213: -6308631562439506947
+    second: botoncito_68
+  - first:
+      213: 758577798538542337
+    second: botoncito_69
+  - first:
+      213: 2704065258974600587
+    second: botoncito_70
+  - first:
+      213: 4231176503717249284
+    second: botoncito_71
+  - first:
+      213: 6784824063210593647
+    second: botoncito_72
+  - first:
+      213: 6148156982289784457
+    second: botoncito_73
+  - first:
+      213: 4238541858778551656
+    second: botoncito_74
+  - first:
+      213: 7603425599536096216
+    second: botoncito_75
+  - first:
+      213: -5136949836046196551
+    second: botoncito_76
+  - first:
+      213: -946879105392298347
+    second: botoncito_77
+  - first:
+      213: 3836147710666895120
+    second: botoncito_78
+  - first:
+      213: -7733557715969141366
+    second: botoncito_79
+  - first:
+      213: -4059216795826702707
+    second: botoncito_80
+  - first:
+      213: 175693591814449263
+    second: botoncito_81
+  - first:
+      213: 7809550259851670735
+    second: botoncito_82
+  - first:
+      213: 8911452934768543218
+    second: botoncito_83
+  - first:
+      213: 6998178496296376461
+    second: botoncito_84
+  - first:
+      213: 3288584906916558221
+    second: botoncito_85
+  - first:
+      213: -2727197187681399972
+    second: botoncito_86
+  - first:
+      213: -7544906441771425312
+    second: botoncito_87
+  - first:
+      213: -7735834344113647921
+    second: botoncito_88
+  - first:
+      213: 2386141765905706490
+    second: botoncito_89
+  - first:
+      213: 8948030768343960364
+    second: botoncito_90
+  - first:
+      213: 8333347104001026106
+    second: botoncito_91
+  - first:
+      213: -7194412979109701596
+    second: botoncito_92
+  - first:
+      213: 7647726886401342573
+    second: botoncito_93
+  - first:
+      213: -3714865898718493733
+    second: botoncito_94
+  - first:
+      213: 4003976074865721488
+    second: botoncito_95
+  - first:
+      213: -5329248060440185006
+    second: botoncito_96
+  - first:
+      213: 4475860409426422674
+    second: botoncito_97
+  - first:
+      213: -2680903147580968448
+    second: botoncito_98
+  - first:
+      213: -3359729972941267561
+    second: botoncito_99
+  - first:
+      213: -2777102596059119076
+    second: botoncito_100
+  - first:
+      213: 6211653713080161840
+    second: botoncito_101
+  - first:
+      213: 7672107194142154097
+    second: botoncito_102
+  - first:
+      213: -2329309088274936949
+    second: botoncito_103
+  - first:
+      213: 3284576466916450817
+    second: botoncito_104
+  - first:
+      213: 4686942007279482648
+    second: botoncito_105
+  - first:
+      213: -2972132165057274289
+    second: botoncito_106
+  - first:
+      213: 8882910986693265435
+    second: botoncito_107
+  - first:
+      213: -5087720187287892290
+    second: botoncito_108
+  - first:
+      213: -1182630687212072381
+    second: botoncito_109
+  - first:
+      213: -2958678193863400385
+    second: botoncito_110
+  - first:
+      213: -8297444762784647094
+    second: botoncito_111
+  - first:
+      213: 289383919627651218
+    second: botoncito_112
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: botoncito_0
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 663
+        width: 30
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11cb3433e6cae8130800000000000000
+      internalID: 3570981143857839121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_1
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 610
+        width: 102
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93bcd97e559b13fd0800000000000000
+      internalID: -2363904550783562951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_2
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 677
+        width: 49
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb7eef8ba77908430800000000000000
+      internalID: 3783190240336734139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_3
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 661
+        width: 104
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2201b31f92479ee20800000000000000
+      internalID: 3380360718807928866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_4
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 615
+        width: 188
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c22643a1302ab5d0800000000000000
+      internalID: -3046086800397950267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_5
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 634
+        width: 95
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85d83756fd1d40970800000000000000
+      internalID: 8720325535906106712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_6
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 661
+        width: 66
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 739f259431cd70a10800000000000000
+      internalID: 1875709745215764791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_7
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 693
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4f44d44ded92f8d0800000000000000
+      internalID: -2814013174765564083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_8
+      rect:
+        serializedVersion: 2
+        x: 1593
+        y: 629
+        width: 75
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7bfbd91ca26fa7c0800000000000000
+      internalID: -4057916247929783428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_9
+      rect:
+        serializedVersion: 2
+        x: 1681
+        y: 626
+        width: 79
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a331c5a74b27df140800000000000000
+      internalID: 4755082901045646138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_10
+      rect:
+        serializedVersion: 2
+        x: 1753
+        y: 683
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee48e3030adcc55c0800000000000000
+      internalID: -4225276262492502802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_11
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 628
+        width: 97
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c31998a6f48e46450800000000000000
+      internalID: 6081240824644473148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_12
+      rect:
+        serializedVersion: 2
+        x: 1848
+        y: 665
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d571be5d78563bb90800000000000000
+      internalID: -7227321342915569827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 506
+        width: 285
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2138d44dea79bec60800000000000000
+      internalID: 7848533552765174546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_14
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 675
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3756c1d2bb1c66f0800000000000000
+      internalID: -690146188056963266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_15
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 653
+        width: 70
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be8f6518fea2b1e00800000000000000
+      internalID: 1016453349057689835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_16
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 644
+        width: 33
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f9eafe092e948f0800000000000000
+      internalID: -555663966879178984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_17
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 659
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9a4ad79080d52570800000000000000
+      internalID: 8441382327297919646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_18
+      rect:
+        serializedVersion: 2
+        x: 2041
+        y: 281
+        width: 112
+        height: 395
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91899898556f5d1d0800000000000000
+      internalID: -3326481902503094247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_19
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 616
+        width: 85
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f1524641c981af50800000000000000
+      internalID: 6890940368054014454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_20
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 642
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fdef6a38355c8180800000000000000
+      internalID: -9111814246090412553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_21
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 659
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50695a497402d9ef0800000000000000
+      internalID: -99888124923636219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_22
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 634
+        width: 21
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a53d5dd9711bd40800000000000000
+      internalID: 5598281778462939742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_23
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 665
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43c0563de7f914980800000000000000
+      internalID: -8556382449965921228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_24
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 659
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e536845b1e2617900800000000000000
+      internalID: 680433740258239326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_25
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 642
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92f919ede800e3200800000000000000
+      internalID: 161567250251357993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_26
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 612
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 973e5e670b3d8a440800000000000000
+      internalID: 4947436945528972153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_27
+      rect:
+        serializedVersion: 2
+        x: 1447
+        y: 626
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4690b7205d023ec0800000000000000
+      internalID: -3588791315146434996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_28
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 642
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a888d3b4fc173bcf0800000000000000
+      internalID: -237721220186011510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_29
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 644
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e22917fe487e8bc0800000000000000
+      internalID: -3778950756768865564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_30
+      rect:
+        serializedVersion: 2
+        x: 1784
+        y: 640
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a9e8cb168e124d10800000000000000
+      internalID: 2108281136903416230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_31
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 15
+        width: 1865
+        height: 617
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37aaebcfd50ae3610800000000000000
+      internalID: 1602894842923231859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_32
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 626
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1615f000ddd9a2230800000000000000
+      internalID: 3614875223432581473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_33
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 616
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85babacc5b96ae9d0800000000000000
+      internalID: -2744264793385096360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_34
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 612
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18bbd46547fcfcd00800000000000000
+      internalID: 995242141243259777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_35
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 586
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f51e5242799829c0800000000000000
+      internalID: -3951739956998826511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_36
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 610
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a2b952d4bfd972a0800000000000000
+      internalID: -6739109399667035481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_37
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 612
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c88819152c5bc610800000000000000
+      internalID: 1642507803511261379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_38
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 607
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fe8296a5e0ae9300800000000000000
+      internalID: 260822736636645110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_39
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 588
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1964c888b9377470800000000000000
+      internalID: 8392239895359547675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_40
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 586
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd7121c3d8fd7d120800000000000000
+      internalID: 2438663520935614431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_41
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 600
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2300ef8d9e8b58ee0800000000000000
+      internalID: -1259397206272769998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_42
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 576
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e332bf1dcf8d5740800000000000000
+      internalID: 5142424460689814502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_43
+      rect:
+        serializedVersion: 2
+        x: 1635
+        y: 590
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f5fdf9486654d00800000000000000
+      internalID: 956283215690030924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_44
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 591
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ede40112ac0394e60800000000000000
+      internalID: 7946936662168194782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_45
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 570
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 496a57c9314b67190800000000000000
+      internalID: -7964980894635809132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_46
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 451
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 415e3bfac39d336a0800000000000000
+      internalID: -6470589384932203244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_47
+      rect:
+        serializedVersion: 2
+        x: 2075
+        y: 457
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f52e4dfaefd330be0800000000000000
+      internalID: -1512296885785402785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_48
+      rect:
+        serializedVersion: 2
+        x: 2095
+        y: 453
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f89b3d4a4e7bde840800000000000000
+      internalID: 5255058532857002383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_49
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 441
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8473fb413713e4560800000000000000
+      internalID: 7299826416353228616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 415
+        width: 35
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dbebdb72f5e4ff40800000000000000
+      internalID: 5761482652936563664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_51
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 262
+        width: 108
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69b62f124d3de6b20800000000000000
+      internalID: 3129671699125136278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_52
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 242
+        width: 32
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e778627ec640680800000000000000
+      internalID: -8789780832680706460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_53
+      rect:
+        serializedVersion: 2
+        x: 2073
+        y: 236
+        width: 42
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42a907486bbf1f640800000000000000
+      internalID: 5112143813366815268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_54
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 88
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be00e0dc6270b1cc0800000000000000
+      internalID: -3739387202370666261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_55
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 214
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e660db604c02f690800000000000000
+      internalID: -7569974552830122264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_56
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 208
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d62de9fc4e0a8fd00800000000000000
+      internalID: 1006731421313585773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_57
+      rect:
+        serializedVersion: 2
+        x: 2031
+        y: 178
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8310f34c082458c50800000000000000
+      internalID: 6666807944207597880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_58
+      rect:
+        serializedVersion: 2
+        x: 2073
+        y: 200
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4d0add29d2133fc0800000000000000
+      internalID: -3516446160059757235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_59
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 128
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5edc1b22f72a60e90800000000000000
+      internalID: -7059776698930049563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_60
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 115
+        width: 33
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cb2f54a963eef7e0800000000000000
+      internalID: -1729695163994919992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_61
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 101
+        width: 14
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41ec36166711c3250800000000000000
+      internalID: 5925630409850474004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_62
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 120
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de5dda5ffec10a340800000000000000
+      internalID: 4872926613759448557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_63
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 98
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55a810884fbe29740800000000000000
+      internalID: 5157443958778989141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_64
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 110
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a59bb991f67a95a60800000000000000
+      internalID: 7663340336560453978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_65
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 99
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f2ee89f6dbe3c520800000000000000
+      internalID: 2721277908404331253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_66
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 101
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813c439940f3772f0800000000000000
+      internalID: -975241505319632104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_67
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 93
+        width: 43
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fc3e6e510db48950800000000000000
+      internalID: 6450488379878292724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_68
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 103
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df3c9fdb40d3378a0800000000000000
+      internalID: -6308631562439506947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_69
+      rect:
+        serializedVersion: 2
+        x: 1366
+        y: 95
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10d33681d72078a00800000000000000
+      internalID: 758577798538542337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_70
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 96
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8dd7aab605c68520800000000000000
+      internalID: 2704065258974600587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_71
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 95
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 401cb06cc9828ba30800000000000000
+      internalID: 4231176503717249284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_72
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 100
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6d9037b989882e50800000000000000
+      internalID: 6784824063210593647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_73
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 90
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98e58b87334a25550800000000000000
+      internalID: 6148156982289784457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_74
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 87
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8659e122d5352da30800000000000000
+      internalID: 4238541858778551656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_75
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 71
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d3e5705c4bc48960800000000000000
+      internalID: 7603425599536096216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_76
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 94
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b027714753e5b8b0800000000000000
+      internalID: -5136949836046196551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_77
+      rect:
+        serializedVersion: 2
+        x: 1927
+        y: 79
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5963add68720cd2f0800000000000000
+      internalID: -946879105392298347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_78
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 65
+        width: 116
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f6a30a40cbc3530800000000000000
+      internalID: 3836147710666895120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_79
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 85
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a859da14b32eca490800000000000000
+      internalID: -7733557715969141366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_80
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 88
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d863372b4d3caa7c0800000000000000
+      internalID: -4059216795826702707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_81
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 79
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f68a9611460307200800000000000000
+      internalID: 175693591814449263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_82
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 79
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc4b406a598116c60800000000000000
+      internalID: 7809550259851670735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_83
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 79
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f5cd71ba37dbab70800000000000000
+      internalID: 8911452934768543218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_84
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 79
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d88d582b3468e1160800000000000000
+      internalID: 6998178496296376461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_85
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 73
+        width: 88
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d85f8769c8663ad20800000000000000
+      internalID: 3288584906916558221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_86
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 81
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5b4ecb6b9c072ad0800000000000000
+      internalID: -2727197187681399972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_87
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 79
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e168aad09b1b4790800000000000000
+      internalID: -7544906441771425312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_88
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 85
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcec6d576abc4a490800000000000000
+      internalID: -7735834344113647921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_89
+      rect:
+        serializedVersion: 2
+        x: 1396
+        y: 78
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afd68843b474d1120800000000000000
+      internalID: 2386141765905706490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_90
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 82
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b486a339acd2c70800000000000000
+      internalID: 8948030768343960364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_91
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 79
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a38e2040a0ff5a370800000000000000
+      internalID: 8333347104001026106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_92
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 79
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 428d4bc538f482c90800000000000000
+      internalID: -7194412979109701596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_93
+      rect:
+        serializedVersion: 2
+        x: 1534
+        y: 81
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6cf723751f222a60800000000000000
+      internalID: 7647726886401342573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_94
+      rect:
+        serializedVersion: 2
+        x: 1577
+        y: 79
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd30ca6b525227cc0800000000000000
+      internalID: -3714865898718493733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_95
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 79
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 090c88fa60bf09730800000000000000
+      internalID: 4003976074865721488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_96
+      rect:
+        serializedVersion: 2
+        x: 1645
+        y: 78
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 257f585ef15ba06b0800000000000000
+      internalID: -5329248060440185006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_97
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 77
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29ba81804537d1e30800000000000000
+      internalID: 4475860409426422674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_98
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 80
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 002b5339ac48bcad0800000000000000
+      internalID: -2680903147580968448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_99
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 79
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79d5a95e367df51d0800000000000000
+      internalID: -3359729972941267561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_100
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 61
+        width: 58
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c12c41117efb579d0800000000000000
+      internalID: -2777102596059119076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_101
+      rect:
+        serializedVersion: 2
+        x: 1945
+        y: 71
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03611eb242a343650800000000000000
+      internalID: 6211653713080161840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_102
+      rect:
+        serializedVersion: 2
+        x: 2106
+        y: 63
+        width: 35
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17ddf8138dcc87a60800000000000000
+      internalID: 7672107194142154097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_103
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 63
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8b8845b9b1acafd0800000000000000
+      internalID: -2329309088274936949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_104
+      rect:
+        serializedVersion: 2
+        x: 1675
+        y: 66
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 102a92ce4e8259d20800000000000000
+      internalID: 3284576466916450817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_105
+      rect:
+        serializedVersion: 2
+        x: 1784
+        y: 65
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 817ffb25cec5b0140800000000000000
+      internalID: 4686942007279482648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_106
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 48
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4e9f3cfa8dd0c6d0800000000000000
+      internalID: -2972132165057274289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_107
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 37
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b18444d8a70764b70800000000000000
+      internalID: 8882910986693265435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_108
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 37
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebe0f101279c469b0800000000000000
+      internalID: -5087720187287892290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_109
+      rect:
+        serializedVersion: 2
+        x: 2073
+        y: 30
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3429f34e7a3769fe0800000000000000
+      internalID: -1182630687212072381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_110
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 33
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f34e312cbd9a0f6d0800000000000000
+      internalID: -2958678193863400385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_111
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 39
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a48bbc233fd89dc80800000000000000
+      internalID: -8297444762784647094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoncito_112
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 33
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 298cd154429140400800000000000000
+      internalID: 289383919627651218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      botoncito_0: 3570981143857839121
+      botoncito_1: -2363904550783562951
+      botoncito_10: -4225276262492502802
+      botoncito_100: -2777102596059119076
+      botoncito_101: 6211653713080161840
+      botoncito_102: 7672107194142154097
+      botoncito_103: -2329309088274936949
+      botoncito_104: 3284576466916450817
+      botoncito_105: 4686942007279482648
+      botoncito_106: -2972132165057274289
+      botoncito_107: 8882910986693265435
+      botoncito_108: -5087720187287892290
+      botoncito_109: -1182630687212072381
+      botoncito_11: 6081240824644473148
+      botoncito_110: -2958678193863400385
+      botoncito_111: -8297444762784647094
+      botoncito_112: 289383919627651218
+      botoncito_12: -7227321342915569827
+      botoncito_13: 7848533552765174546
+      botoncito_14: -690146188056963266
+      botoncito_15: 1016453349057689835
+      botoncito_16: -555663966879178984
+      botoncito_17: 8441382327297919646
+      botoncito_18: -3326481902503094247
+      botoncito_19: 6890940368054014454
+      botoncito_2: 3783190240336734139
+      botoncito_20: -9111814246090412553
+      botoncito_21: -99888124923636219
+      botoncito_22: 5598281778462939742
+      botoncito_23: -8556382449965921228
+      botoncito_24: 680433740258239326
+      botoncito_25: 161567250251357993
+      botoncito_26: 4947436945528972153
+      botoncito_27: -3588791315146434996
+      botoncito_28: -237721220186011510
+      botoncito_29: -3778950756768865564
+      botoncito_3: 3380360718807928866
+      botoncito_30: 2108281136903416230
+      botoncito_31: 1602894842923231859
+      botoncito_32: 3614875223432581473
+      botoncito_33: -2744264793385096360
+      botoncito_34: 995242141243259777
+      botoncito_35: -3951739956998826511
+      botoncito_36: -6739109399667035481
+      botoncito_37: 1642507803511261379
+      botoncito_38: 260822736636645110
+      botoncito_39: 8392239895359547675
+      botoncito_4: -3046086800397950267
+      botoncito_40: 2438663520935614431
+      botoncito_41: -1259397206272769998
+      botoncito_42: 5142424460689814502
+      botoncito_43: 956283215690030924
+      botoncito_44: 7946936662168194782
+      botoncito_45: -7964980894635809132
+      botoncito_46: -6470589384932203244
+      botoncito_47: -1512296885785402785
+      botoncito_48: 5255058532857002383
+      botoncito_49: 7299826416353228616
+      botoncito_5: 8720325535906106712
+      botoncito_50: 5761482652936563664
+      botoncito_51: 3129671699125136278
+      botoncito_52: -8789780832680706460
+      botoncito_53: 5112143813366815268
+      botoncito_54: -3739387202370666261
+      botoncito_55: -7569974552830122264
+      botoncito_56: 1006731421313585773
+      botoncito_57: 6666807944207597880
+      botoncito_58: -3516446160059757235
+      botoncito_59: -7059776698930049563
+      botoncito_6: 1875709745215764791
+      botoncito_60: -1729695163994919992
+      botoncito_61: 5925630409850474004
+      botoncito_62: 4872926613759448557
+      botoncito_63: 5157443958778989141
+      botoncito_64: 7663340336560453978
+      botoncito_65: 2721277908404331253
+      botoncito_66: -975241505319632104
+      botoncito_67: 6450488379878292724
+      botoncito_68: -6308631562439506947
+      botoncito_69: 758577798538542337
+      botoncito_7: -2814013174765564083
+      botoncito_70: 2704065258974600587
+      botoncito_71: 4231176503717249284
+      botoncito_72: 6784824063210593647
+      botoncito_73: 6148156982289784457
+      botoncito_74: 4238541858778551656
+      botoncito_75: 7603425599536096216
+      botoncito_76: -5136949836046196551
+      botoncito_77: -946879105392298347
+      botoncito_78: 3836147710666895120
+      botoncito_79: -7733557715969141366
+      botoncito_8: -4057916247929783428
+      botoncito_80: -4059216795826702707
+      botoncito_81: 175693591814449263
+      botoncito_82: 7809550259851670735
+      botoncito_83: 8911452934768543218
+      botoncito_84: 6998178496296376461
+      botoncito_85: 3288584906916558221
+      botoncito_86: -2727197187681399972
+      botoncito_87: -7544906441771425312
+      botoncito_88: -7735834344113647921
+      botoncito_89: 2386141765905706490
+      botoncito_9: 4755082901045646138
+      botoncito_90: 8948030768343960364
+      botoncito_91: 8333347104001026106
+      botoncito_92: -7194412979109701596
+      botoncito_93: 7647726886401342573
+      botoncito_94: -3714865898718493733
+      botoncito_95: 4003976074865721488
+      botoncito_96: -5329248060440185006
+      botoncito_97: 4475860409426422674
+      botoncito_98: -2680903147580968448
+      botoncito_99: -3359729972941267561
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
